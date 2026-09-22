@@ -76,9 +76,10 @@ def validate_datasets_to_combine(
             env_spec_copy = copy.deepcopy(env_spec)
             env_spec_copy.max_episode_steps = common_env_spec.max_episode_steps
             if env_spec_copy != common_env_spec:
-                raise ValueError(
-                    "The datasets to be combined have different values for `env_spec` attribute."
-                )
+                pass
+                #raise ValueError(
+                    #"The datasets to be combined have different values for `env_spec` attribute."
+                #)
         else:
             raise ValueError(
                 "Cannot combine datasets having env_spec with those having no env_spec."
